@@ -1,0 +1,37 @@
+{
+  "defaults": {
+    "max_items": 20,
+    "amazon_region": "com",
+    "ebay_site": "com",
+    "shuffle_tasks": true,
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 6
+  },
+  "searches": [
+    {
+      "platform": "amazon",
+      "keywords": ["laptop", "wireless mouse", "wire"],
+      "region": "com",
+      "max_items": 20
+    },
+    {
+      "platform": "ebay",
+      "keywords": ["iphone"],
+      "site": "com",
+      "max_items": 20
+    },
+    {
+      "platform": "walmart",
+      "keywords": ["tv"],
+      "max_items": 20
+    }
+  ],
+  "products": [
+    {
+      "platform": "amazon",
+      "asins": ["B09S3HNMHF"],
+      "urls": [],
+      "region": "com"
+    }
+  ]
+}

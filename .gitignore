@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Crawler runtime output
+storage/
+data/
+*.log
+
+# Editor and local agent state
+.idea/
+.vscode/
+.agents/
+
+# OS files
+.DS_Store
+Thumbs.db
